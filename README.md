@@ -16,3 +16,23 @@ nome: string = "Tchongomongo"
 
 
 ```
+
+---
+```
+  Evite o uso do ELSE
+```
+
+```
+//ruim
+  if(a==b)
+    console.log('iguais')
+  else
+    console.log('diferentes')
+
+//bom
+  if(a==b)
+    console.log('iguais')
+  if (a!=b)
+    console.log('diferentes')
+```
+
