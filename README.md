@@ -36,3 +36,9 @@ nome: string = "Tchongomongo"
     console.log('diferentes')
 ```
 
+###   tipagem variável
+
+```
+nunca utilizar var, sempre let ou const
+```
+
